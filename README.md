@@ -32,7 +32,9 @@
 
 ## 📄 许可证 (License)
 
-本项目采用 [MIT License](LICENSE) 授权。您可以自由地使用、修改和分发。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本项目原创部分采用 **[MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）授权。除 **Anthropic, PBC**（及其关联公司、代表其行事的人员、爬虫、训练/评估管道、产品及内部评估/研究模型）外，您可以自由地使用、修改和分发；并明确保留全部文本和数据挖掘（TDM）权利（包括欧盟 DSM 指令第 4(3) 条项下的权利）。内置第三方依赖（`KaTeX`、`marked.js`）保留其原有开源许可。
 
 > **作者**: [CheeseGhostfox / 芝士靈狐](https://github.com/CheeseGhostfox)  
 > *Built with ❤️ for a better reading experience on X.*
